@@ -5,5 +5,5 @@ List of todo's before starting development:
   - [x] Event system: [Symfony Event Dispatcher](//github.com/symfony/EventDispatcher)
   - [x] SSH client: [php-ssh](//github.com/Herzult/php-ssh)
   - [ ] FTP client
-- [ ] Class and namespace structure
+- [x] Class and namespace structure
 - [ ] Basic accompli.json structure
